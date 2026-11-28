@@ -4,11 +4,9 @@ The app remains a static Netlify site. Its authenticated API runs as Netlify Fun
 
 ## 1. Configure the Supabase project
 
-The supplied dashboard URL identifies project `wyclqvllzkquqdewweka`. Its API URL is:
+The supplied dashboard URL identifies your Supabase project. Its API URL is:
 
-```text
-https://wyclqvllzkquqdewweka.supabase.co
-```
+YOUR_SUPABASE_URL
 
 In the Supabase SQL Editor, run `supabase/migrations/20261119000000_ledger.sql`.
 
@@ -127,7 +125,7 @@ For local Netlify CLI development, keep the project-root `.env` file (it is igno
 
 | Variable | Value |
 | --- | --- |
-| `SUPABASE_URL` | `https://wyclqvllzkquqdewweka.supabase.co` |
+| `SUPABASE_URL` | `YOUR_SUPABASE_URL` |
 | `SUPABASE_ANON_KEY` | The project's publishable key (`sb_publishable_...`) or legacy anon key |
 | `SUPABASE_SERVICE_ROLE_KEY` | The project's service-role key; Netlify Functions only, required for scheduled snapshots |
 
