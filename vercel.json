@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/supabase-config",
-      "destination": "/api/supabase-config.mjs"
+      "destination": "/api/supabase-config.js"
     },
     {
       "source": "/api/ledger",
