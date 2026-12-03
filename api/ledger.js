@@ -108,22 +108,38 @@ module.exports = async function handler(request, response) {
         return send(400, { error: "Invalid ledger page request." });
       }
       const transactionPath = `/rest/v1/ledger_transactions?select=id,payload,deleted_at,updated_at&agency_id=eq.${membership.agency_id}&deleted_at=is.null&order=created_at.asc,id.asc`;
-      const [parties, transactions] = await Promise.all([
-        offset === 0
-          ? supabaseFetchAll(url, anonKey, token, `/rest/v1/agency_parties?select=id,name,deleted_at,updated_at&agency_id=eq.${membership.agency_id}&deleted_at=is.null&order=name.asc`)
-          : Promise.resolve([]),
-        supabaseFetch(url, anonKey, token, `${transactionPath}&limit=${pageSize}&offset=${offset}`),
-      ]);
+      let parties = [];
+      let transactions;
+      try {
+        parties = offset === 0
+          ? await supabaseFetchAll(url, anonKey, token, `/rest/v1/agency_parties?select=id,name,deleted_at,updated_at&agency_id=eq.${membership.agency_id}&deleted_at=is.null&order=name.asc`)
+          : [];
+      } catch (error) {
+        console.error("Optional party read failed:", error.message);
+      }
+      transactions = await supabaseFetch(url, anonKey, token, `${transactionPath}&limit=${pageSize}&offset=${offset}`);
       if (!Array.isArray(transactions)) throw new Error("Supabase returned an invalid transaction page.");
-      const revision = offset === 0 ? await agencyRevision(url, anonKey, token, membership.agency_id) : null;
+      let revision = null;
+      if (offset === 0) {
+        try {
+          revision = await agencyRevision(url, anonKey, token, membership.agency_id);
+        } catch (error) {
+          console.error("Optional revision read failed:", error.message);
+        }
+      }
       let backups = [];
       if (membership.role === "admin" && offset === 0) {
-        backups = await supabaseFetch(
-          url,
-          anonKey,
-          token,
-          `/rest/v1/ledger_backup_snapshots?select=id,backup_date,created_at,transaction_count,party_count&agency_id=eq.${membership.agency_id}&order=backup_date.desc&limit=90`,
-        );
+        try {
+          backups = await supabaseFetch(
+            url,
+            anonKey,
+            token,
+            `/rest/v1/ledger_backup_snapshots?select=id,backup_date,created_at,transaction_count,party_count&agency_id=eq.${membership.agency_id}&order=backup_date.desc&limit=90`,
+          );
+        } catch (error) {
+          console.error("Optional backup read failed:", error.message);
+          backups = [];
+        }
       }
       return send(200, {
         records: transactions.map(row => ({ ...row.payload, id: row.id, _updatedAt: row.updated_at })),
