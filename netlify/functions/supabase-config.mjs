@@ -6,8 +6,8 @@ function json(statusCode, body) {
 }
 
 export default async function handler() {
-  const url = process.env.SUPABASE_URL;
-  const anonKey = process.env.SUPABASE_ANON_KEY;
+  const url = process.env.SUPABASE_URL || "https://wyclqvllzkquqdewweka.supabase.co";
+  const anonKey = process.env.SUPABASE_ANON_KEY || "sb_publishable_9pnycMDb4mp940GTrXQrsg_bEiNxORH";
   if (!url || !anonKey) {
     console.error("Supabase configuration is missing from the Netlify environment.");
     return json(503, { error: "Cloud database is not configured. Contact the agency administrator." });

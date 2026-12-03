@@ -84,8 +84,8 @@ export default async function handler(request) {
     return json(405, { error: "Only GET and POST are supported." });
   }
 
-  const url = process.env.SUPABASE_URL;
-  const anonKey = process.env.SUPABASE_ANON_KEY;
+  const url = process.env.SUPABASE_URL || "https://wyclqvllzkquqdewweka.supabase.co";
+  const anonKey = process.env.SUPABASE_ANON_KEY || "sb_publishable_9pnycMDb4mp940GTrXQrsg_bEiNxORH";
   const token = request.headers.get("authorization")?.replace(/^Bearer\s+/i, "");
   if (!url || !anonKey) return json(503, { error: "Cloud database is not configured." });
   if (!token) return json(401, { error: "Sign in before accessing the ledger." });
