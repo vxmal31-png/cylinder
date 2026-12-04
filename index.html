@@ -9,8 +9,6 @@
   <title>SRINIVASA AGENCY | LPG Cylinder &amp; Party Ledger</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -212,6 +210,57 @@
     }
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
     @media print{body>nav,body>header{display:none!important}body>main{margin:0!important;padding:0!important}.agency-table-wrap thead th{position:static}}
+    :root{--agency-navy:#173342;--agency-blue:#0f766e;--agency-bg:#f3f7f6;--agency-card:#fff;--agency-text:#1e3038;--agency-line:#dce7e5;--agency-green:#16836f;--agency-amber:#c78219;--agency-red:#c2413b}
+    html,body{background:var(--agency-bg)!important;color:var(--agency-text)!important}
+    body{background-image:radial-gradient(ellipse at 92% 0%,rgba(15,118,110,.045),transparent 34%)!important}
+    body>header{height:72px;box-shadow:0 4px 18px rgba(23,51,66,.055)!important}
+    .agency-topbar-title strong{font-size:16px;letter-spacing:-.025em}
+    .agency-topbar-title span{letter-spacing:.13em}
+    .agency-current-date{padding:8px 11px;border:1px solid var(--agency-line);border-radius:10px;background:#f8fbfa}
+    .agency-global-search{height:38px;border:1px solid var(--agency-line)!important;border-radius:11px!important}
+    .agency-icon-button{border-radius:12px!important;background:#f8fbfa!important}
+    .agency-icon-button:hover{background:#e8f4f1!important;border-color:#b9d8d1!important;color:#0f766e!important}
+    body>nav{background:linear-gradient(180deg,#173744 0%,#122d3b 100%)!important;box-shadow:6px 0 24px rgba(15,43,54,.12)!important}
+    .agency-brand-mark{border-color:#ffffff30;background:#ffffff14}
+    body>nav .tab-btn{min-height:44px;font-size:12.5px!important;border-radius:11px!important}
+    body>nav .tab-btn:hover{background:#ffffff12!important;transform:translateX(3px)}
+    body>nav .tab-btn.text-indigo-700{background:#ffffff1a!important;border-color:#ffffff23!important;box-shadow:inset 3px 0 #53c5ad!important}
+    .agency-nav-icon{width:18px;height:18px;stroke-width:1.75;opacity:.95}
+    body>main{padding-top:30px!important}
+    .agency-section-title{font-size:14px;letter-spacing:-.01em}
+    .agency-section-title>span:first-child>span:last-child{letter-spacing:-.035em}
+    .tab-content>div,.tab-content .bg-white,#entryBatchCard{border-radius:17px!important;box-shadow:0 5px 18px rgba(23,51,66,.045)!important}
+    .agency-stat-card{border-radius:16px;background:linear-gradient(150deg,#fff 0%,#fbfdfc 100%);padding:19px;min-height:132px}
+    .agency-stat-card:nth-child(1) .agency-stat-icon{background:#eaf4f1;color:#167664}
+    .agency-stat-card:nth-child(2) .agency-stat-icon{background:#eaf1fa;color:#3468a6}
+    .agency-stat-card:nth-child(3) .agency-stat-icon{background:#eaf5ee;color:#368257}
+    .agency-stat-card:nth-child(4) .agency-stat-icon{background:#fff4e3;color:#b57716}
+    .agency-stat-card:nth-child(5) .agency-stat-icon{background:#f0edfa;color:#7154a5}
+    .agency-stat-value{font-size:29px;letter-spacing:-.055em}
+    .agency-stat-note{font-size:10.5px}
+    .agency-chart{height:205px}
+    .agency-table-wrap{border-radius:13px}
+    .agency-table-wrap thead th{background:#f4f8f7;color:#526b72;padding-top:12px;padding-bottom:12px}
+    .agency-table-wrap tbody tr{transition:background .15s ease}
+    .agency-table-wrap tbody tr:hover{background:#f2f8f6}
+    .agency-pending-item{border-color:#e8efed;background:#fbfdfc;border-radius:12px;padding:12px}
+    .agency-report-card,.agency-settings-card{border-radius:15px;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+    .agency-report-card:hover,.agency-settings-card:hover{border-color:#bfd9d3;box-shadow:0 8px 20px rgba(23,51,66,.07);transform:translateY(-1px)}
+    .agency-auth-gate{background:radial-gradient(ellipse at 15% 15%,rgba(15,118,110,.1),transparent 35%),linear-gradient(145deg,#f3f7f6,#eef3f6)}
+    .agency-auth-card{border-radius:22px;border-color:#e0e9e7;box-shadow:0 28px 80px rgba(23,51,66,.13)}
+    .agency-auth-card button{background:linear-gradient(100deg,#0f766e,#168779);box-shadow:0 7px 16px rgba(15,118,110,.18)}
+    .agency-auth-card button:hover{background:#0b655e;box-shadow:0 9px 22px rgba(15,118,110,.24)}
+    .agency-auth-card input:focus{border-color:#63a99b!important;box-shadow:0 0 0 4px rgba(15,118,110,.12)!important}
+    .bg-indigo-600,.hover\:bg-indigo-600:hover{background-color:var(--agency-blue)!important}
+    .text-indigo-600,.text-indigo-700,.text-indigo-900{color:var(--agency-blue)!important}
+    .bg-indigo-50{background-color:#e9f4f1!important}
+    .text-emerald-700,.text-emerald-800{color:#167664!important}
+    .bg-emerald-600{background-color:#16836f!important}
+    .agency-inline-icon{width:17px;height:17px;display:inline-block;flex:0 0 17px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .agency-icon-button .agency-inline-icon{width:16px;height:16px}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(15,118,110,.28)!important;outline-offset:2px}
+    @media(max-width:900px){body>header{height:68px}.agency-current-date{display:none}}
+    @media(max-width:560px){.agency-auth-card{padding:25px 22px}.agency-stat-card{border-radius:14px}}
   </style>
 </head>
 <body class="bg-gradient-to-br from-slate-50 via-slate-100 to-indigo-50/30 text-slate-800 font-sans min-h-screen flex flex-col relative">
@@ -256,7 +305,7 @@
       </div>
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-md shadow-indigo-200">
-          <i class="fa-solid fa-industry text-lg"></i>
+          <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l6 3V8l6 3V5h6v16H3Z"/><path d="M7 15h2m4 0h2m4 0h1m-13 3h2m4 0h2m4 0h1"/></svg>
         </div>
         <div>
           <h1 class="text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
@@ -268,10 +317,10 @@
       <!-- Global Top Backup Buttons -->
       <div id="backupHeaderControls" class="flex items-center gap-2">
         <button onclick="exportBackupJSON()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow-md shadow-emerald-100 transition flex items-center gap-1.5">
-          <i class="fa-solid fa-download"></i> Save Backup
+          <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg> Save Backup
         </button>
         <label class="bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold px-4 py-2 rounded-xl shadow-md shadow-sky-100 cursor-pointer transition flex items-center gap-1.5">
-          <i class="fa-solid fa-upload"></i> Load Backup
+          <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0 4 4m-4-4L8 8"/><path d="M5 14v5h14v-5"/></svg> Load Backup
           <input type="file" id="backupFileInput" accept=".json" class="hidden" onchange="handleBackupUpload(event)">
         </label>
       </div>
@@ -387,7 +436,7 @@
     <div id="tab-entry" class="tab-content space-y-6">
       <div id="entryBatchCard" class="bg-white rounded-3xl p-6 elevated-card border border-slate-100">
         <h2 class="text-base font-black text-slate-800 mb-4 flex items-center gap-2.5">
-          <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center"><i class="fa-solid fa-pen-to-square text-sm"></i></span>
+          <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L9 19l-5 1 1-5 11.5-11.5Z"/></svg></span>
           Batch Cylinder Entry - Srinivasa Agency
         </h2>
 
@@ -441,7 +490,7 @@
               Cylinder Numbers & Individual Remarks (<span id="activeSlotCount">10</span> Active Slots):
             </span>
             <button onclick="addMoreSlots(5)" class="text-xs text-indigo-600 hover:text-indigo-800 font-bold flex items-center gap-1 bg-indigo-50 px-3 py-1 rounded-lg">
-              <i class="fa-solid fa-plus-circle"></i> Add 5 More
+              <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8m-4-4h8"/></svg> Add 5 More
             </button>
           </div>
           <div id="slotsGrid" class="flex flex-col gap-2.5 bg-slate-50/80 p-4 rounded-2xl border border-slate-200/80"></div>
@@ -509,7 +558,7 @@
       <div class="bg-white p-5 rounded-2xl elevated-card border border-slate-100 space-y-3">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
           <div class="relative">
-            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs"></i>
+            <svg class="agency-inline-icon absolute left-3.5 top-3 text-slate-400" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
             <input type="text" id="cylSearch" oninput="scheduleLedgerSearch('cylinder')" placeholder="Search: No, Party, Date, Notes..." class="w-full pl-9 pr-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none focus:ring-2 focus:ring-indigo-500 bg-slate-50/50">
           </div>
           <select id="cylFilterShow" onchange="renderCylinderWise()" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none bg-slate-50/50 font-semibold">
@@ -544,7 +593,7 @@
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
           <div class="relative">
-            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs"></i>
+            <svg class="agency-inline-icon absolute left-3.5 top-3 text-slate-400" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
             <input type="text" id="partySearch" oninput="scheduleLedgerSearch('party')" placeholder="Search: Party, No, Date, Notes..." class="w-full pl-9 pr-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none focus:ring-2 focus:ring-indigo-500 bg-slate-50/50">
           </div>
           <select id="partyFilterShow" onchange="renderPartyWise()" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none bg-slate-50/50 font-semibold">
@@ -569,7 +618,7 @@
           <button type="button" onclick="clearDateFilter('party')" class="text-[11px] font-bold text-indigo-700 bg-indigo-50 px-3 py-2 rounded-lg">Clear dates</button>
         </div>
                     <button onclick="promptExport('party_summary')" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-2.5 px-4 rounded-xl shadow-md shadow-emerald-100 transition flex items-center justify-center gap-1.5">
-            <i class="fa-solid fa-file-pdf"></i> Party Summary PDF (Print/Save)
+            <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h6"/></svg> Party Summary PDF (Print/Save)
           </button>
         </div>
       </div>
@@ -581,7 +630,7 @@
       <div class="bg-white p-5 rounded-2xl elevated-card border border-slate-100 space-y-3">
         <h2 class="text-base font-black text-slate-800">Date-Wise Ledger Summary</h2>
         <div class="relative">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs"></i>
+          <svg class="agency-inline-icon absolute left-3.5 top-3 text-slate-400" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
           <input type="text" id="dateSearch" oninput="scheduleLedgerSearch('date')" placeholder="Search: Cyl No, Party Name, Particular Date, Notes..." class="w-full pl-9 pr-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none focus:ring-2 focus:ring-indigo-500 bg-slate-50/50">
         </div>
       </div>
@@ -595,13 +644,13 @@
           <h3 class="text-base font-black text-slate-800">All Registered Movement Logs</h3>
           <div class="flex flex-wrap gap-2">
             <button onclick="promptExport('all_logs_csv')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shadow-xs flex items-center gap-1">
-              <i class="fa-solid fa-file-excel"></i> Excel / CSV Export
+              <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13l4 5m0-5-4 5m8-5h-2v5h2"/></svg> Excel / CSV Export
             </button>
             <button onclick="promptExport('all_logs_word')" class="bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shadow-xs flex items-center gap-1">
-              <i class="fa-solid fa-file-word"></i> Word Download
+              <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M7 13h2l1 5 2-5 2 5 1-5h2"/></svg> Word Download
             </button>
             <button onclick="promptExport('all_logs_pdf')" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shadow-xs flex items-center gap-1">
-              <i class="fa-solid fa-file-pdf"></i> PDF (Print/Save)
+              <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8m-8 4h6"/></svg> PDF (Print/Save)
             </button>
             <button onclick="deleteSelectedRows()" class="bg-rose-700 hover:bg-rose-800 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
               Bulk Delete
@@ -613,7 +662,7 @@
         </div>
 
         <div class="relative">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs"></i>
+          <svg class="agency-inline-icon absolute left-3.5 top-3 text-slate-400" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
           <input type="text" id="logsSearch" oninput="scheduleLedgerSearch('logs')" placeholder="Search: Cyl No, Party Name, Date, Notes..." class="w-full pl-9 pr-3.5 py-2 border border-slate-300 rounded-xl text-xs outline-none focus:ring-2 focus:ring-indigo-500 bg-slate-50/50">
         </div>
 
@@ -684,20 +733,20 @@
     <button type="button" onclick="adjustAppZoom(10)" aria-label="Zoom in">+</button>
     <button type="button" onclick="resetAppZoom()" style="width:auto;padding:0 10px;font-size:11px;">Reset</button>
     <button type="button" onclick="clearAppCache()" title="Clear temporary app cache (your saved records will not be deleted)" aria-label="Clear temporary app cache" style="width:auto;padding:0 11px;font-size:11px;background:#fff7ed;color:#c2410c;white-space:nowrap;">
-      <i class="fa-solid fa-broom"></i> Clear Cache
+      <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4 5 5M3 21l9-9m-6 6 6 3 9-9-6-6-9 9Z"/></svg> Clear Cache
     </button>
   </div>
 
   <!-- Scroll to Top Floating Button -->
   <button id="scrollToTopBtn" onclick="scrollToTop()" class="fixed bottom-6 right-6 bg-indigo-600 hover:bg-indigo-700 text-white w-12 h-12 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 opacity-0 pointer-events-none z-50 hover:scale-105 active:scale-95 shadow-indigo-300">
-    <i class="fa-solid fa-arrow-up text-base"></i>
+    <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6M12 9v12"/></svg>
   </button>
 
   <!-- 1-Click Export Customization Modal -->
   <div id="exportModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
     <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4 border border-slate-100 text-center">
       <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto text-lg">
-        <i class="fa-solid fa-file-arrow-down"></i>
+        <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M12 11v7m0 0 3-3m-3 3-3-3"/></svg>
       </div>
       <div>
         <h3 class="text-base font-black text-slate-900">Export Customization</h3>
@@ -727,7 +776,7 @@
           <div><label class="block text-[10px] text-slate-500 mb-1">To date</label><input type="date" id="exportToDate" class="w-full border border-slate-300 rounded-lg p-2 text-xs"></div>
         </div>
         <button onclick="executeExport('with')" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs py-3 rounded-xl transition shadow-md shadow-indigo-100 flex items-center justify-center gap-2">
-          <i class="fa-solid fa-check-circle"></i> With Notes & Days Count
+          <svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg> With Notes &amp; Days Count
         </button>
         <button onclick="executeExport('without')" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs py-3 rounded-xl transition">
           Without Notes & Days Count
@@ -2351,11 +2400,11 @@
           const view = createLedgerButton('view', '', 'agency-icon-button', { id: i.id });
           view.setAttribute('aria-label', 'View transaction');
           view.title = 'View';
-          view.innerHTML = '<i class="fa-regular fa-eye"></i>';
+          view.innerHTML = '<svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
           const edit = createLedgerButton('edit', '', 'agency-icon-button', { id: i.id });
           edit.setAttribute('aria-label', 'Edit transaction');
           edit.title = 'Edit';
-          edit.innerHTML = '<i class="fa-solid fa-pen-to-square"></i>';
+          edit.innerHTML = '<svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L9 19l-5 1 1-5L16.5 3.5Z"/></svg>';
           const del = createLedgerButton('delete', 'Del', 'bg-rose-50 hover:bg-rose-100 text-rose-600 px-2.5 py-1 rounded-lg text-[11px] font-bold', { id: i.id });
           rowActions.append(status, view, edit, del);
           row.append(details, rowActions);
@@ -2514,7 +2563,7 @@
             <td class="p-3 font-extrabold text-slate-800">${escapeHtml(row.cylinder || '-')}</td>
             <td class="p-3 text-slate-600"><div>${formatDateWithDay(row.fullDate)}</div><div class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(row.fullNotes ?? row.notes ?? '')}</div></td>
             <td class="p-3 text-slate-600"><div>${formatDateWithDay(row.emptyDate)}</div><div class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(row.emptyNotes || '')}</div><span class="text-[10px] text-slate-500 italic block font-medium">${escapeHtml(getDurationText(row))}</span></td>
-            <td class="p-2 text-right whitespace-nowrap"><button data-ledger-action="view" data-id="${escapeHtml(row.id)}" aria-label="View transaction" title="View" class="agency-icon-button"><i class="fa-regular fa-eye"></i></button> <button data-ledger-action="edit" data-id="${escapeHtml(row.id)}" aria-label="Edit transaction" title="Edit" class="agency-icon-button"><i class="fa-solid fa-pen-to-square"></i></button> <button data-ledger-action="delete" data-id="${escapeHtml(row.id)}" aria-label="Delete transaction" title="Delete" class="agency-icon-button" style="color:#dc2626!important"><i class="fa-regular fa-trash-can"></i></button></td>
+            <td class="p-2 text-right whitespace-nowrap"><button data-ledger-action="view" data-id="${escapeHtml(row.id)}" aria-label="View transaction" title="View" class="agency-icon-button"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button> <button data-ledger-action="edit" data-id="${escapeHtml(row.id)}" aria-label="Edit transaction" title="Edit" class="agency-icon-button"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L9 19l-5 1 1-5L16.5 3.5Z"/></svg></button> <button data-ledger-action="delete" data-id="${escapeHtml(row.id)}" aria-label="Delete transaction" title="Delete" class="agency-icon-button" style="color:#c2413b!important"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18m-2 0-.9 14H5.9L5 6m4 0V4h6v2m-5 4v6m4-6v6"/></svg></button></td>
           </tr>`).join('') : '<tr><td colspan="4" class="p-5 text-center text-xs text-slate-400">Party registered. No cylinder transactions yet.</td></tr>';
         const card = document.createElement('div');
         card.className = 'bg-white rounded-2xl elevated-card border border-slate-100 p-4 space-y-3';
@@ -2522,7 +2571,7 @@
           <div class="flex flex-wrap justify-between items-center gap-2">
             <h3 class="font-black text-sm text-slate-900">${escapeHtml(partyName)} <span class="text-slate-500 font-semibold text-xs bg-slate-100 px-2.5 py-0.5 rounded-md">(${items.length} transactions)</span></h3>
             <div class="flex flex-wrap items-center gap-1.5">
-              <button data-ledger-action="party-word" data-party="${escapeHtml(partyName)}" class="bg-indigo-600 text-white font-bold text-[11px] px-3 py-2 rounded-xl"><i class="fa-solid fa-file-word"></i> Word</button>
+              <button data-ledger-action="party-word" data-party="${escapeHtml(partyName)}" class="bg-indigo-600 text-white font-bold text-[11px] px-3 py-2 rounded-xl"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M7 13h2l1 5 2-5 2 5 1-5h2"/></svg> Word</button>
               <button data-ledger-action="party-pdf" data-party="${escapeHtml(partyName)}" class="bg-rose-600 text-white font-bold text-[11px] px-3 py-2 rounded-xl">PDF</button>
               <button data-ledger-action="party-rename" data-party="${escapeHtml(partyName)}" class="bg-sky-50 text-sky-700 font-bold text-[11px] px-3 py-2 rounded-xl">Rename</button>
               <button data-ledger-action="party-delete" data-party="${escapeHtml(partyName)}" class="bg-rose-50 text-rose-700 font-bold text-[11px] px-3 py-2 rounded-xl">Delete</button>
@@ -2570,7 +2619,7 @@
             <td class="p-3 font-extrabold text-slate-800">${escapeHtml(row.party || '-')}</td>
             <td class="p-3 text-slate-600"><div>${formatDateWithDay(row.fullDate)}</div><div class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(row.fullNotes ?? row.notes ?? '')}</div></td>
             <td class="p-3 text-slate-600"><div>${formatDateWithDay(row.emptyDate)}</div><div class="text-[10px] text-slate-500 italic mt-0.5">${escapeHtml(row.emptyNotes || '')}</div><span class="text-[10px] text-slate-500 italic block font-medium">${escapeHtml(getDurationText(row))}</span></td>
-            <td class="p-2 text-right whitespace-nowrap"><button data-ledger-action="view" data-id="${escapeHtml(row.id)}" aria-label="View transaction" title="View" class="agency-icon-button"><i class="fa-regular fa-eye"></i></button> <button data-ledger-action="edit" data-id="${escapeHtml(row.id)}" aria-label="Edit transaction" title="Edit" class="agency-icon-button"><i class="fa-solid fa-pen-to-square"></i></button> <button data-ledger-action="delete" data-id="${escapeHtml(row.id)}" aria-label="Delete transaction" title="Delete" class="agency-icon-button" style="color:#dc2626!important"><i class="fa-regular fa-trash-can"></i></button></td>
+            <td class="p-2 text-right whitespace-nowrap"><button data-ledger-action="view" data-id="${escapeHtml(row.id)}" aria-label="View transaction" title="View" class="agency-icon-button"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button> <button data-ledger-action="edit" data-id="${escapeHtml(row.id)}" aria-label="Edit transaction" title="Edit" class="agency-icon-button"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L9 19l-5 1 1-5L16.5 3.5Z"/></svg></button> <button data-ledger-action="delete" data-id="${escapeHtml(row.id)}" aria-label="Delete transaction" title="Delete" class="agency-icon-button" style="color:#c2413b!important"><svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18m-2 0-.9 14H5.9L5 6m4 0V4h6v2m-5 4v6m4-6v6"/></svg></button></td>
           </tr>`).join('');
         const card = document.createElement('div');
         card.className = 'bg-white rounded-2xl elevated-card border border-slate-100 p-4 space-y-3';
@@ -2651,16 +2700,16 @@
         const view = createLedgerButton('view', '', 'agency-icon-button', { id: row.id });
         view.setAttribute('aria-label', 'View transaction');
         view.title = 'View';
-        view.innerHTML = '<i class="fa-regular fa-eye"></i>';
+        view.innerHTML = '<svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
         const edit = createLedgerButton('edit', '', 'agency-icon-button', { id: row.id });
         edit.setAttribute('aria-label', 'Edit transaction');
         edit.title = 'Edit';
-        edit.innerHTML = '<i class="fa-solid fa-pen-to-square"></i>';
+        edit.innerHTML = '<svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="m16.5 3.5 4 4L9 19l-5 1 1-5L16.5 3.5Z"/></svg>';
         const del = createLedgerButton('delete', '', 'agency-icon-button', { id: row.id });
         del.setAttribute('aria-label', 'Delete transaction');
         del.title = 'Delete';
         del.style.color = '#dc2626';
-        del.innerHTML = '<i class="fa-regular fa-trash-can"></i>';
+        del.innerHTML = '<svg class="agency-inline-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18m-2 0-.9 14H5.9L5 6m4 0V4h6v2m-5 4v6m4-6v6"/></svg>';
         actionCell.append(view, edit, del);
 
         tr.append(checkboxCell, numberCell, fullCell, emptyCell, partyCell, cylinderCell, statusCell, notesCell, actionCell);
